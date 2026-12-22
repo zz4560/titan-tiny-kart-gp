@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Titan &amp; Tiny Kart GP: grow giant to smash barriers or shrink to slip through shortcut tunnels — 12 tracks, 12 racers, 10 items, 4 cups, 3 laps</title>
+<style>
+  html, body {
+    margin: 0; padding: 0; height: 100%;
+    background: #0d1230;
+    display: flex; align-items: center; justify-content: center;
+    font-family: system-ui, "Segoe UI", Arial, sans-serif;
+  }
+  canvas {
+    display: block;
+    width: min(100vw, calc(100vh * 1.6));
+    aspect-ratio: 1280 / 800;
+    box-shadow: 0 12px 60px rgba(0,0,0,0.6);
+    background: #1c2340;
+  }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="800"></canvas>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
